@@ -1,0 +1,24 @@
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.15);
+}
+
+.container {
+  border-radius: 4px;
+  color: rgb(65, 65, 59);
+  background-color: #f8f9fa;
+  padding: 20px;
+}
+
+.logotipo {
+    height: 50px !important;      
+    margin-left: 10px;    
+    margin-right: 10px;
+    color: floralwhite;
+}

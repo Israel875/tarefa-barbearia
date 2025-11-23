@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Barbearia</title>
+
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+  <div class="container">
+
+    <img src="./image/barbearia.png" alt="imagem-logo" class="logotipo">
+
+    <a class="navbar-brand fw-bold" href="#">Barbearia Prime</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav" aria-controls="navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+<section id="home" class="text-center text-light d-flex align-items-center"
+style="
+  height: 80vh;
+  background: url('./img/banner.jpg') center/cover no-repeat;
+">
+  <div class="container">
+      <h1 class="fw-bold display-4">Seu novo visual começa aqui</h1>
+      <p class="lead mt-3">Cortes modernos, barba alinhada e atendimento premium.</p>
+      <a href="#contato" class="btn btn-primary btn-lg mt-3">Agendar agora</a>
+  </div>
+</section>
+
+
+<section id="sobre" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Sobre Nós</h2>
+    <p class="text-center fs-5">
+      Somos uma barbearia especializada em cortes modernos, barba, hidratação e cuidados masculinos.
+      Nosso objetivo é proporcionar uma experiência única, com qualidade, conforto e estilo.
+    </p>
+  </div>
+</section>
+
+
+<section id="servicos" class="py-5" style="background-color: #F8F9FA;">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Nossos Serviços</h2>
+
+    <div class="row g-4">
+
+      
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="./image/social.png" class="card-img-top" alt="Corte Social">
+          <div class="card-body">
+            <h5 class="card-title">Corte Social</h5>
+            <p class="card-text">R$ 20,00</p>
+            <a href="#" class="btn btn-primary">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="./image/criança.png" class="card-img-top" alt="Corte Infantil">
+          <div class="card-body">
+            <h5 class="card-title">Corte Infantil</h5>
+            <p class="card-text">R$ 35,00</p>
+             <a href="#" class="btn btn-primary">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="./image/degrade.png" class="card-img-top" alt="Degrade">
+          <div class="card-body">
+            <h5 class="card-title">Degrade</h5>
+            <p class="card-text">R$ 25,00</p>
+             <a href="#" class="btn btn-primary">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="depoimentos" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Depoimentos</h2>
+
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active text-center">
+          <p class="fs-5">"Melhor barbearia da região! Atendimento impecável."</p>
+          <small>- João Silva</small>
+        </div>
+
+        <div class="carousel-item text-center">
+          <p class="fs-5">"Corte perfeito! Voltarei com certeza."</p>
+          <small>- Carlos Eduardo</small>
+        </div>
+
+        <div class="carousel-item text-center">
+          <p class="fs-5">"Ambiente moderno e profissionais excelentes."</p>
+          <small>- Matheus Lima</small>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contato" class="py-5" style="background-color: #F8F9FA;">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Fale Conosco</h2>
+
+    <form class="mx-auto" style="max-width: 600px;">
+      <div class="mb-3">
+        <label class="form-label">Nome</label>
+        <input type="text" class="form-control" placeholder="Seu nome" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">E-mail</label>
+        <input type="email" class="form-control" placeholder="seu@email.com" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Mensagem</label>
+        <textarea class="form-control" rows="4" placeholder="Digite sua mensagem"></textarea>
+      </div>
+
+      <button class="btn btn-primary w-100">Enviar</button>
+    </form>
+
+  </div>
+</section>
+
+
+<footer class="text-center py-3 bg-dark text-light">
+  <p class="mb-0">© 2025 Barbearia Prime — Todos os direitos reservados</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
